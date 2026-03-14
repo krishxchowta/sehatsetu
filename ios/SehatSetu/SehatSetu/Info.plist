@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>SehatSetu</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>$(PRODUCT_BUNDLE_PACKAGE_TYPE)</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>MinimumOSVersion</key>
+	<string>17.0</string>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+	</dict>
+	<key>UILaunchScreen</key>
+	<dict/>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<!-- Privacy Permissions -->
+	<key>NSCameraUsageDescription</key>
+	<string>SehatSetu needs camera access to scan patient QR codes, barcodes, and printed slips for fast patient identification.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>SehatSetu needs microphone access to capture consultation audio for doctor notes and transcription.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>SehatSetu may use speech recognition for assisted capture features, while secure server-side transcription handles the official multilingual consultation draft.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>SehatSetu may save or access consultation reference images from your photo library.</string>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
+	<key>SehatSetuBackendBaseURL</key>
+	<string>http://172.20.10.3:3000</string>
+	<!-- URL Schemes for deep links from web platform -->
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>com.sehatsetu.doctorapp</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>sehatsetu</string>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>
